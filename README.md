@@ -1,4 +1,31 @@
-# Lidpet Auto Post
+# Lidpet Auto Post v2 (Dec 2026): community first
+
+**Strategy:** njam3o community dyal dog & cat lovers, machi nbi3o f kol post.
+- **Post wa7ed f nhar** (12:30 PM New York), machi 2.
+- **80/20:** 4 posts community 9bel ma ytposta post dyal produit (`PRODUCT_EVERY=5`).
+- **Ma kayn ta tkrar:** ila l queue khawya, ma kaytposta walo w kaywslek message f Telegram (RECYCLE=0).
+- **Posts dyal produit l9dam (posts/1..21)** b "Shop now" **ma b9awch kaytposṭaw**. Ghir post li fih `"approved": true` f post.json (caption jdida soft) y9der ytposta.
+- **Katbda `START_DATE` = 2026-12-12** (7ta 11 Dec, posts mprogrammin f Metricool). Bddel f Settings > Variables > START_DATE.
+
+## Community posts: `community/<id>/`
+- Tsawer jahzin (01.jpg, 02.jpg… 1080x1350) + `post.json`:
+```json
+{"type": "community", "title": "...", "priority": 50, "caption": "Instagram caption (hook + so2al + 3-5 hashtags)",
+ "tiktok_caption": "...", "not_before": "2026-12-27"}
+```
+- `priority` kbir = ytposta 9bel. `not_before` (ikhtiyari) = ma ytposṭach 9bel dak nhar.
+- Kaytposta f **Instagram (carousel) + Facebook (photos)**. **TikTok:** tsawer + caption kaywslou f Telegram, posti b photo mode + trending sound (TikTok API ma katkhllich nposṭiw photo-carousel automatiquement men GitHub).
+- Mn ba3d ma ytposta: kaymchi l `community_done/` w kayttsejjel f `.history.json`.
+- Tsawer kayttsaybo b `marketing/community/make_carousels.py` (f l workspace dyal Lidpet).
+
+## Rules
+- Ma n3awdouch nfs l post ola nfs l caption.
+- Ma nkhtar3ouch clients, reviews ola 9isas.
+- Captions: hook f awal str, so2al ola "tag a friend" f lekher, bla "Shop now".
+
+---
+
+# (v1) Lidpet Auto Post: l'documentation l9dima
 
 2 dial l'merrat f nhar (14:00 w 00:00 UTC) katakhod l'post jay men `posts/`, kat9ad les creatives, w katposti:
 

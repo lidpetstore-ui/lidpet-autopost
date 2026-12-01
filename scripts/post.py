@@ -1,5 +1,14 @@
 """
-Kaypposti l'post jay (awal dossier f posts/) f Instagram, Facebook, Pinterest w TikTok.
+Lidpet autopost v2 (Dec 2026): COMMUNITY FIRST.
+
+Kol nhar post wa7ed:
+  - community/<id>/  : posts dyal community (carousel tsawer jahzin + post.json type "community").
+                       Kaytposṭaw f Instagram (carousel) + Facebook (photos). TikTok: kaywslou l Telegram
+                       (tsawer + caption) bach tposti photo-carousel b trending sound.
+  - posts/<n>/       : posts dyal produit. Kaytposṭaw GHIR ila post.json fih "approved": true
+                       (caption jdida, soft, bla "Shop now"), w GHIR ila l 4 posts li 9bel kanu community (80/20).
+Ma kayn ta recycle: ila l queue khawya, ma kaytposta walo w kaywslek message f Telegram.
+History f .history.json (date, id, type).
 
 Kol plateforme katkhdem GHIR ila les secrets dyalha kaynin (chouf README.md).
 Status dyal kol plateforme kayttsejjel f posts/<n>/status.json: ila wa7da fshlat,
@@ -25,7 +34,11 @@ env = os.environ.get
 DRY = env("DRY_RUN", "0") == "1"
 REPO = env("GITHUB_REPOSITORY", "")
 BRANCH = env("BRANCH", "main")
-RECYCLE = env("RECYCLE", "1") == "1"
+RECYCLE = env("RECYCLE", "0") == "1"   # v2: ma kan3awdoch nfs l posts
+START_DATE = env("START_DATE", "")       # YYYY-MM-DD: 9bel had nhar ma kaytposta walo (Metricool khddam)
+COMMUNITY, COMMUNITY_DONE = ROOT / "community", ROOT / "community_done"
+HISTORY = ROOT / ".history.json"
+PRODUCT_EVERY = int(env("PRODUCT_EVERY", "5"))   # 1 post dyal produit l kol 5 posts (80/20)
 
 GRAPH = "https://graph.facebook.com/v21.0"
 FB_TOKEN, FB_PAGE_ID, IG_USER_ID = env("PAGE_ACCESS_TOKEN", ""), env("FB_PAGE_ID", ""), env("IG_USER_ID", "")
@@ -199,6 +212,8 @@ def facebook_caption(cfg):
     """Facebook kaykhlli liens: caption bla hashtags bzaf + lien direct l'produit."""
     if cfg.get("facebook_caption"):
         return cfg["facebook_caption"]
+    if cfg.get("type") == "community":
+        return "\n".join(ln for ln in cfg["caption"].splitlines() if not ln.strip().startswith("#")).strip()
     lines = [ln for ln in cfg["caption"].splitlines() if not ln.strip().startswith("#")]
     text = "\n".join(lines).replace("Shop now: link in bio · lidpet.store", f"Shop now 👉 {cfg['url']}").strip()
     return text if cfg["url"] in text else f"{text}\n\nShop now 👉 {cfg['url']}"
@@ -282,59 +297,82 @@ def kind_of(p):
     return json.loads((p / "post.json").read_text(encoding="utf-8")).get("kind", "apparel")
 
 
-def next_folder():
-    ready = lambda p: (p / "post.json").exists() and (READY / p.name / "video.mp4").exists()
+def load_history():
+    return json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else []
+
+
+def save_history(h):
+    HISTORY.write_text(json.dumps(h[-200:], indent=1), encoding="utf-8")
+
+
+def product_allowed(history):
+    """80/20: produit ghir ila l (PRODUCT_EVERY-1) posts li 9bel kamlin community."""
+    need = PRODUCT_EVERY - 1
+    last = [h["type"] for h in history[-need:]]
+    return len(last) >= need and all(t == "community" for t in last)
+
+
+def next_community():
+    if not COMMUNITY.exists():
+        return None
 
     def order(p):
-        # post.json "priority": ra9m kbir = kaytposṭa 9bel (masalan produits dyal Noël). Sinon b ra9m dyal dossier.
         prio = json.loads((p / "post.json").read_text(encoding="utf-8")).get("priority", 0)
         return (-prio, nat(p.name))
-    folders = sorted([p for p in POSTS.iterdir() if p.is_dir() and ready(p)], key=order)
-    if folders:
-        # Tnawob: post "apparel" (Printful) mn ba3d post "gear" (CJ) w l3aks, ila kayn.
-        last = LAST_KIND.read_text(encoding="utf-8").strip() if LAST_KIND.exists() else ""
-        other = [p for p in folders if kind_of(p) != last]
-        return other[0] if other else folders[0]
-    done = sorted([p for p in DONE.iterdir() if p.is_dir()], key=lambda p: nat(p.name))
-    if RECYCLE and done and not DRY:
-        print(f"posts/ khawya: kanrj3o {len(done)} posts men done/ w nbdaw men l'awal")
-        for d in done:
-            (d / "status.json").unlink(missing_ok=True)
-            shutil.move(str(d), str(POSTS / d.name))
-        return next_folder()
-    return None
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+
+    def ready(p):
+        if not ((p / "post.json").exists() and slides_of(p)):
+            return False
+        # "not_before": "YYYY-MM-DD" -> post mrtbet b nhar (masalan New Year), ma kaytposṭach 9bel
+        return json.loads((p / "post.json").read_text(encoding="utf-8")).get("not_before", "") <= today
+    folders = [p for p in COMMUNITY.iterdir() if p.is_dir() and ready(p)]
+    return sorted(folders, key=order)[0] if folders else None
 
 
-def main():
-    folder = next_folder()
-    if not folder:
-        print("Ma kayn ta post wajed (khass post.json + ready/<n>/video.mp4).")
-        return
-    cfg = json.loads((folder / "post.json").read_text(encoding="utf-8"))
-    out = READY / folder.name
-    carousel = sorted((out / "carousel").glob("*.jpg"))
-    video, pin = out / "video.mp4", out / "pin.jpg"
-    print(f"Post {folder.name}: {cfg['product']}")
+def next_product():
+    """Ghir posts dyal produit li fihom "approved": true (caption v2) w video jahz."""
+    def ok(p):
+        if not ((p / "post.json").exists() and (READY / p.name / "video.mp4").exists()):
+            return False
+        return bool(json.loads((p / "post.json").read_text(encoding="utf-8")).get("approved"))
 
-    steps = {
-        "instagram_carousel": lambda: instagram_carousel(carousel, cfg["caption"]),
-        "instagram_reel": lambda: instagram_reel(video, cfg["caption"]),
-        "facebook_photos": lambda: facebook_photos(carousel, facebook_caption(cfg)),
-        "facebook_video": lambda: facebook_video(video, facebook_caption(cfg)),
-        "pinterest_pin": lambda: pinterest_pin(pin, cfg),
-        "tiktok_video": lambda: tiktok_video(video, cfg.get("tiktok_caption", cfg["caption"])),
-        "telegram_video": lambda: telegram_send(video, cfg, folder.name),
-    }
-    on = enabled()
-    if not any(on.values()) and not DRY:
-        print("7ta plateforme ma mconnectiya mazal (zid les secrets f GitHub). Walo ma tposta.")
-        return
+    def order(p):
+        prio = json.loads((p / "post.json").read_text(encoding="utf-8")).get("priority", 0)
+        return (-prio, nat(p.name))
+    folders = sorted([p for p in POSTS.iterdir() if p.is_dir() and ok(p)], key=order)
+    return folders[0] if folders else None
+
+
+def slides_of(folder):
+    return sorted([f for f in folder.iterdir() if f.suffix.lower() in (".jpg", ".jpeg", ".png")], key=lambda f: nat(f.stem))[:10]
+
+
+def telegram_slides(folder, cfg):
+    """TikTok photo-carousel: tsawer + caption f Telegram, nta katposti b trending sound."""
+    media = [{"type": "photo", "media": raw_url(f)} for f in slides_of(folder)]
+    media[0]["caption"] = f"🐾 Lidpet community post: {cfg.get('title', folder.name)}\nPosti f TikTok (photo mode + trending sound) 👇"[:1024]
+    tg("sendMediaGroup", data={"chat_id": TG_CHAT, "media": json.dumps(media)})
+    tg("sendMessage", data={"chat_id": TG_CHAT, "text": f"🎵 TIKTOK\n\n{cfg.get('tiktok_caption', cfg['caption'])}"[:4096]})
+    return "sent"
+
+
+def notify(text):
+    print(text)
+    if TG_TOKEN and TG_CHAT and not DRY:
+        try:
+            tg("sendMessage", data={"chat_id": TG_CHAT, "text": text[:4096]})
+        except Exception as e:
+            print(f"  [warn] telegram: {e}", file=sys.stderr)
+
+
+def run_steps(folder, cfg, steps, on):
     status_file = folder / "status.json"
     st = json.loads(status_file.read_text()) if status_file.exists() else {}
     ok = True
     for name, fn in steps.items():
-        if not on[name]:
-            print(f"  [off ] {name} (ma kaynch secrets)")
+        if not on.get(name):
+            print(f"  [off ] {name}")
             continue
         if st.get(name):
             print(f"  [skip] {name} deja tposta")
@@ -350,16 +388,76 @@ def main():
         except Exception as e:
             ok = False
             print(f"  [FAIL] {name}: {e}", file=sys.stderr)
+    return ok, status_file
 
+
+def main():
+    today = time.strftime("%Y-%m-%d", time.gmtime())
+    if START_DATE and today < START_DATE and not DRY:
+        print(f"Mazal: l automation katbda {START_DATE} (Metricool khddam 7ta l dak nhar).")
+        return
+    history = load_history()
+    if history and history[-1].get("date") == today and not DRY:
+        print("Deja tposta post lyoum (1 post f nhar).")
+        return
+
+    folder, kind = None, None
+    if product_allowed(history):
+        folder = next_product()
+        kind = "product" if folder else None
+    if not folder:
+        folder = next_community()
+        kind = "community" if folder else None
+    if not folder:
+        notify("⚠️ Lidpet autopost: queue dyal community khawya. Ma tposta walo lyoum. Zid posts f community/.")
+        return
+
+    cfg = json.loads((folder / "post.json").read_text(encoding="utf-8"))
+    on = enabled()
+    print(f"Post {kind} {folder.name}: {cfg.get('title') or cfg.get('product')}")
+
+    if kind == "community":
+        slides = slides_of(folder)
+        steps = {
+            "instagram_carousel": lambda: instagram_carousel(slides, cfg["caption"]),
+            "facebook_photos": lambda: facebook_photos(slides, facebook_caption(cfg)),
+            "telegram_video": lambda: telegram_slides(folder, cfg),
+        }
+    else:
+        out = READY / folder.name
+        carousel = sorted((out / "carousel").glob("*.jpg"))
+        video, pin = out / "video.mp4", out / "pin.jpg"
+        steps = {
+            "instagram_carousel": lambda: instagram_carousel(carousel, cfg["caption"]),
+            "instagram_reel": lambda: instagram_reel(video, cfg["caption"]),
+            "facebook_photos": lambda: facebook_photos(carousel, facebook_caption(cfg)),
+            "facebook_video": lambda: facebook_video(video, facebook_caption(cfg)),
+            "pinterest_pin": lambda: pinterest_pin(pin, cfg),
+            "tiktok_video": lambda: tiktok_video(video, cfg.get("tiktok_caption", cfg["caption"])),
+            "telegram_video": lambda: telegram_send(video, cfg, folder.name),
+        }
+
+    if not any(on.values()) and not DRY:
+        print("7ta plateforme ma mconnectiya mazal (zid les secrets f GitHub). Walo ma tposta.")
+        return
+    ok, status_file = run_steps(folder, cfg, steps, on)
     if DRY:
         check_connections(on)
-        print("DRY RUN: walo ma tposta.")
+        print(f"DRY RUN: walo ma tposta. (product_allowed={product_allowed(history)})")
         return
     if ok:
         status_file.unlink(missing_ok=True)
-        LAST_KIND.write_text(cfg.get("kind", "apparel"), encoding="utf-8")
-        shutil.move(str(folder), str(DONE / folder.name))
-        print(f"Kml: post {folder.name} -> done/")
+        dest = (COMMUNITY_DONE if kind == "community" else DONE)
+        dest.mkdir(exist_ok=True)
+        shutil.move(str(folder), str(dest / folder.name))
+        history.append({"date": today, "id": folder.name, "type": kind})
+        save_history(history)
+        if kind == "product":
+            LAST_KIND.write_text(cfg.get("kind", "apparel"), encoding="utf-8")
+        left = len([p for p in COMMUNITY.iterdir() if p.is_dir()]) if COMMUNITY.exists() else 0
+        print(f"Kml: {kind} {folder.name} -> {dest.name}/ | community b9aw f queue: {left}")
+        if left <= 2:
+            notify(f"🐾 Lidpet autopost: b9aw ghir {left} posts community f queue. Khass nzido.")
     else:
         print("Chi plateforme fshlat: ghadi n3awdo ghir hiya f run jay.")
         sys.exit(1)
