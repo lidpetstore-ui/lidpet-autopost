@@ -1,11 +1,17 @@
 # Lidpet Auto Post v2 (Dec 2026): community first
 
 **Strategy:** njam3o community dyal dog & cat lovers, machi nbi3o f kol post.
-- **Post wa7ed f nhar** (12:30 PM New York), machi 2.
+- **2 posts f nhar**: 12:30 PM w 7:30 PM New York (`MAX_PER_DAY=2`).
+- **Formats:** lists, polls, this-or-that, humor, **quizzes** (jawab f slide lekher), **games** (pick a box, elf/superhero name, find the heart).
 - **80/20:** 4 posts community 9bel ma ytposta post dyal produit (`PRODUCT_EVERY=5`).
-- **Ma kayn ta tkrar:** ila l queue khawya, ma kaytposta walo w kaywslek message f Telegram (RECYCLE=0).
+- **Queue ma katkhwach:** kol run kay9ad posts jdad men `content/bank.json` (`scripts/community_render.py --ensure 3`). Kol post kaytposta merra wa7da (RECYCLE=0). Mlli ybda l bank y9errab ysali, kaywslek message f Telegram.
+- **Telegram:** kol post kaywslek f Telegram (tsawer + caption TikTok) bach tposti f TikTok.
+- **`.skip_slots.json`:** slots fin kayn post f Metricool (masalan `2026-12-02:pm`), GitHub ma kayposti fihom.
 - **Posts dyal produit l9dam (posts/1..21)** b "Shop now" **ma b9awch kaytposṭaw**. Ghir post li fih `"approved": true` f post.json (caption jdida soft) y9der ytposta.
-- **Katbda `START_DATE` = 2026-12-12** (7ta 11 Dec, posts mprogrammin f Metricool). Bddel f Settings > Variables > START_DATE.
+- **Katbda 1 Dec 2026.**
+
+## Content bank: `content/bank.json`
+Kol item 3ndo `id`, `format` (list, single, poll, quiz, gift_pick, name_game, odd_one_out), l content dyalo, `caption`, `tiktok_caption`, w `priority` (ikhtiyari). Zid items jdad hna; l automation kat9ad tsawer bou7dha.
 
 ## Community posts: `community/<id>/`
 - Tsawer jahzin (01.jpg, 02.jpg… 1080x1350) + `post.json`:

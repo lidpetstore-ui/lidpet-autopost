@@ -39,6 +39,8 @@ START_DATE = env("START_DATE", "")       # YYYY-MM-DD: 9bel had nhar ma kaytpost
 COMMUNITY, COMMUNITY_DONE = ROOT / "community", ROOT / "community_done"
 HISTORY = ROOT / ".history.json"
 PRODUCT_EVERY = int(env("PRODUCT_EVERY", "5"))   # 1 post dyal produit l kol 5 posts (80/20)
+MAX_PER_DAY = int(env("MAX_PER_DAY", "2"))       # 2 posts f nhar (12:30 PM w 7:30 PM New York)
+SKIP_SLOTS = ROOT / ".skip_slots.json"           # ["2026-12-02:pm", ...] slots fin kayn post f Metricool
 
 GRAPH = "https://graph.facebook.com/v21.0"
 FB_TOKEN, FB_PAGE_ID, IG_USER_ID = env("PAGE_ACCESS_TOKEN", ""), env("FB_PAGE_ID", ""), env("IG_USER_ID", "")
@@ -391,14 +393,25 @@ def run_steps(folder, cfg, steps, on):
     return ok, status_file
 
 
+def ny_now():
+    """Wa9t New York (EST, UTC-5; f summer DST UTC-4: farq sa3a ma kaybddelch l slot)."""
+    return time.gmtime(time.time() - 5 * 3600)
+
+
 def main():
-    today = time.strftime("%Y-%m-%d", time.gmtime())
+    now = ny_now()
+    today = time.strftime("%Y-%m-%d", now)
+    slot = "pm" if now.tm_hour >= 15 else "am"
     if START_DATE and today < START_DATE and not DRY:
-        print(f"Mazal: l automation katbda {START_DATE} (Metricool khddam 7ta l dak nhar).")
+        print(f"Mazal: l automation katbda {START_DATE}.")
+        return
+    skip = json.loads(SKIP_SLOTS.read_text(encoding="utf-8")) if SKIP_SLOTS.exists() else []
+    if f"{today}:{slot}" in skip and not DRY:
+        print(f"Slot {today}:{slot} f .skip_slots.json (kayn post f Metricool). Walo.")
         return
     history = load_history()
-    if history and history[-1].get("date") == today and not DRY:
-        print("Deja tposta post lyoum (1 post f nhar).")
+    if len([h for h in history if h.get("date") == today]) >= MAX_PER_DAY and not DRY:
+        print(f"Deja tposṭaw {MAX_PER_DAY} posts lyoum.")
         return
 
     folder, kind = None, None
@@ -409,7 +422,7 @@ def main():
         folder = next_community()
         kind = "community" if folder else None
     if not folder:
-        notify("⚠️ Lidpet autopost: queue dyal community khawya. Ma tposta walo lyoum. Zid posts f community/.")
+        notify("⚠️ Lidpet autopost: queue khawya w content/bank.json tsala. Khass nzido posts jdad f bank.")
         return
 
     cfg = json.loads((folder / "post.json").read_text(encoding="utf-8"))
@@ -456,8 +469,14 @@ def main():
             LAST_KIND.write_text(cfg.get("kind", "apparel"), encoding="utf-8")
         left = len([p for p in COMMUNITY.iterdir() if p.is_dir()]) if COMMUNITY.exists() else 0
         print(f"Kml: {kind} {folder.name} -> {dest.name}/ | community b9aw f queue: {left}")
-        if left <= 2:
-            notify(f"🐾 Lidpet autopost: b9aw ghir {left} posts community f queue. Khass nzido.")
+        try:
+            bank = json.loads((ROOT / "content" / "bank.json").read_text(encoding="utf-8"))
+            used = {h["id"] for h in history} | {p.name for p in COMMUNITY.iterdir()} | {p.name for p in COMMUNITY_DONE.iterdir()}
+            unused = len([b for b in bank if b["id"] not in used])
+        except Exception:
+            unused = -1
+        if left + max(unused, 0) <= 10:
+            notify(f"🐾 Lidpet autopost: b9aw {left} posts f queue + {unused} f bank (~{(left + max(unused, 0)) // 2} iyam). Khass nzido.")
     else:
         print("Chi plateforme fshlat: ghadi n3awdo ghir hiya f run jay.")
         sys.exit(1)

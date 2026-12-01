@@ -1,0 +1,760 @@
+[
+ {
+  "id": "b01-quiz-cat-sleep",
+  "format": "quiz",
+  "question": "How many hours a day does an average cat sleep?",
+  "options": [
+   "6 to 8 hours",
+   "12 to 16 hours",
+   "20 to 22 hours"
+  ],
+  "answer": 1,
+  "fact": "Cats sleep around 12 to 16 hours a day, often in short naps. So yes, the nap on your laptop is normal.",
+  "caption": "Pet quiz time 🐱 No googling!\n\nComment A, B or C BEFORE you swipe. Let's see who really knows cats 👇\n\n#catsofinstagram #catmom #catfacts #petquiz",
+  "tiktok_caption": "Pet quiz: how long do cats sleep? 🐱 Comment A, B or C #catsoftiktok #catfacts #quiz",
+  "priority": 999
+ },
+ {
+  "id": "b02-poll-bed",
+  "format": "poll",
+  "question": "Does your pet sleep in your bed?",
+  "options": [
+   "Yes, every night",
+   "Never, they have their own bed",
+   "They own the bed, I just rent a corner"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Honest answers only 🛏️🐾\n\nComment 1, 2 or 3. We already know most of you are a 3.\n\n#dogsofinstagram #catsofinstagram #petparent #dogmom",
+  "tiktok_caption": "Does your pet sleep in your bed? 1, 2 or 3 🛏️ #petsoftiktok #dogmom #catmom",
+  "priority": 996
+ },
+ {
+  "id": "b03-gift-pick",
+  "format": "gift_pick",
+  "title": "Pick a gift box for your pet",
+  "reveals": [
+   "Unlimited belly rubs for a year",
+   "The comfiest spot on your bed. Forever.",
+   "A lifetime supply of zoomies"
+  ],
+  "caption": "Pick a box for your pet: 1, 2 or 3? 🎁\n\nComment your number first, then swipe to see what they got 👇\n\n#dogsofinstagram #catsofinstagram #petlife #giftforpets",
+  "tiktok_caption": "Pick a gift box for your pet 🎁 1, 2 or 3? #petsoftiktok #dogmom #catmom",
+  "priority": 994
+ },
+ {
+  "id": "b04-list-cat-loves-you",
+  "format": "list",
+  "kicker": "cat moms",
+  "title": "Signs your cat\nsecretly loves you",
+  "items": [
+   [
+    "Slow blinks from across the room.",
+    "That's a cat kiss."
+   ],
+   [
+    "They bring you 'gifts'.",
+    "Sometimes alive. It's love."
+   ],
+   [
+    "They sleep on your clothes.",
+    "Your smell = safe place."
+   ],
+   [
+    "They headbutt you.",
+    "You've been claimed."
+   ],
+   [
+    "They show you their belly.",
+    "Do NOT touch it. It's a trap."
+   ]
+  ],
+  "end_title": "How many does yours do?",
+  "end_sub": "Comment the number and tag a cat mom",
+  "caption": "Your cat loves you more than they'll ever admit 🐱💛\n\nHow many of these does yours do? 👇\n\n#catsofinstagram #catmom #catlove #catlife",
+  "tiktok_caption": "Signs your cat secretly loves you 🐱 #catsoftiktok #catmom",
+  "priority": 978
+ },
+ {
+  "id": "b05-quiz-dog-nose",
+  "format": "quiz",
+  "question": "What makes every dog's nose unique?",
+  "options": [
+   "The color",
+   "The pattern of ridges, like a fingerprint",
+   "The size"
+  ],
+  "answer": 1,
+  "fact": "A dog's nose print has a unique pattern of ridges and creases, a bit like our fingerprints.",
+  "caption": "Pet quiz 🐶 Comment A, B or C before you swipe!\n\nBonus: show us your dog's nose in the comments 👇\n\n#dogsofinstagram #dogmom #dogfacts #petquiz",
+  "tiktok_caption": "Dog quiz: what makes every nose unique? 🐶 #dogsoftiktok #dogfacts #quiz",
+  "priority": 992
+ },
+ {
+  "id": "b06-elf-name",
+  "format": "name_game",
+  "title": "Find your pet's elf name",
+  "letters": [
+   "Jingle",
+   "Sparkle",
+   "Twinkle",
+   "Snowy",
+   "Cookie",
+   "Merry",
+   "Tinsel",
+   "Candy",
+   "Frosty",
+   "Holly",
+   "Pudding",
+   "Sugar",
+   "Mistle",
+   "Peppermint",
+   "Glitter",
+   "Cocoa",
+   "Snickers",
+   "Velvet",
+   "Buttons",
+   "Ginger",
+   "Marshmallow",
+   "Pinecone",
+   "Waffles",
+   "Noodle",
+   "Biscuit",
+   "Sprinkles"
+  ],
+  "months": [
+   "Pawsome",
+   "Snowpaws",
+   "McFluff",
+   "Sleighbells",
+   "Wigglebottom",
+   "Toetoes",
+   "Barkington",
+   "Muffinpaws",
+   "Treatsalot",
+   "Fuzzbutt",
+   "Snugglepuff",
+   "Jinglepaws"
+  ],
+  "footer": "Comment your pet's elf name!",
+  "caption": "Every pet needs an elf name this Christmas 🎄🐾\n\nFirst letter of their name + the month they were born (or adopted).\n\nComment your pet's elf name below 👇\n\n#christmaswithpets #dogsofinstagram #catsofinstagram #elfname",
+  "tiktok_caption": "Find your pet's elf name 🎄 comment yours! #petsoftiktok #christmas #elfname",
+  "priority": 998
+ },
+ {
+  "id": "b07-single-this-or-that-life",
+  "format": "single",
+  "title": "This or that: pet life",
+  "lines": [
+   "Beach day  or  snow day",
+   "Squeaky toy  or  tennis ball",
+   "Car ride  or  couch nap",
+   "Belly rubs  or  ear scratches"
+  ],
+  "footer": "Comment your pet's picks",
+  "caption": "This or that, pet edition 🐾\n\nAnswer for your pet, not for you 😄 Drop their picks below 👇\n\n#dogsofinstagram #catsofinstagram #thisorthat #petlife",
+  "tiktok_caption": "This or that: pet edition 🐾 #petsoftiktok #thisorthat"
+ },
+ {
+  "id": "b08-poll-pet-count",
+  "format": "poll",
+  "question": "How many pets live in your house?",
+  "options": [
+   "Just one (spoiled)",
+   "Two (a team)",
+   "Three or more (a zoo)"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Roll call 🐶🐱🐰\n\nHow many pets live with you? Comment 1, 2 or 3 and tell us their names 👇\n\n#petparent #dogsofinstagram #catsofinstagram #multipethousehold",
+  "tiktok_caption": "How many pets do you have? 🐾 #petsoftiktok #petparent"
+ },
+ {
+  "id": "b09-list-dogs-no-sense",
+  "format": "list",
+  "kicker": "dog logic",
+  "title": "Things dogs do that\nmake zero sense",
+  "items": [
+   [
+    "Spin three times before lying down.",
+    "Every. Single. Time."
+   ],
+   [
+    "Bark at their own reflection.",
+    "Who is that handsome stranger?"
+   ],
+   [
+    "Bring you a toy, then won't let go.",
+    "Fetch, but make it confusing."
+   ],
+   [
+    "Sleep on the floor next to a bed.",
+    "Their $80 bed."
+   ],
+   [
+    "Lose their mind at the doorbell on TV.",
+    "Every time."
+   ]
+  ],
+  "end_title": "Which one is your dog?",
+  "end_sub": "Comment the number, or add the weird thing yours does",
+  "caption": "Dogs are the best and also make no sense 🐶😂\n\nWhich one is your dog? Or tell us the weirdest thing yours does 👇\n\n#dogsofinstagram #funnydogs #dogmom #doglogic",
+  "tiktok_caption": "Things dogs do that make zero sense 🐶😂 #dogsoftiktok #funnydogs"
+ },
+ {
+  "id": "b10-quiz-kittens",
+  "format": "quiz",
+  "question": "What is a group of kittens called?",
+  "options": [
+   "A kindle",
+   "A pack",
+   "A herd"
+  ],
+  "answer": 0,
+  "fact": "A group of kittens is called a kindle. And a group of adult cats? A clowder.",
+  "caption": "Bet you didn't know this one 🐱 Comment A, B or C first, then swipe!\n\n#catsofinstagram #catfacts #kittens #petquiz",
+  "tiktok_caption": "What is a group of kittens called? 🐱 #catsoftiktok #catfacts #quiz",
+  "priority": 984
+ },
+ {
+  "id": "b11-odd-one-out",
+  "format": "odd_one_out",
+  "title": "Find the heart hiding between the paws",
+  "caption": "Quick game 👀 One heart is hiding between the paws.\n\nComment the row and column, then swipe to check. No cheating!\n\n#petgames #dogsofinstagram #catsofinstagram #findit",
+  "tiktok_caption": "Find the hidden heart 👀 #game #petsoftiktok",
+  "priority": 988
+ },
+ {
+  "id": "b12-single-three-emojis",
+  "format": "single",
+  "title": "Describe your pet with 3 emojis",
+  "lines": [
+   "No words allowed.",
+   "",
+   "Just 3 emojis."
+  ],
+  "footer": "Go! We'll guess who they are",
+  "caption": "Describe your pet with 3 emojis. No words allowed 😄\n\nWe'll try to guess their personality 👇\n\n#dogsofinstagram #catsofinstagram #petlife #emojigame",
+  "tiktok_caption": "Describe your pet in 3 emojis 😄 #petsoftiktok"
+ },
+ {
+  "id": "b13-list-house-rules-cat",
+  "format": "list",
+  "kicker": "house rules",
+  "title": "Rules in a house\nwith a cat",
+  "items": [
+   [
+    "All boxes belong to the cat.",
+    "Even the ones with stuff inside."
+   ],
+   [
+    "Closed doors are a crime.",
+    "Open. It. Now."
+   ],
+   [
+    "Breakfast is at 5 AM.",
+    "Says who? Says the cat."
+   ],
+   [
+    "Your laptop is a heated bed.",
+    "Work can wait."
+   ],
+   [
+    "Anything on a table can fall.",
+    "And it will."
+   ]
+  ],
+  "end_title": "What rule did we forget?",
+  "end_sub": "Add your cat's house rule in the comments",
+  "caption": "The official rules of every house with a cat 🐱📜\n\nWhat rule did we forget? 👇\n\n#catsofinstagram #catmom #catlife #funnycats",
+  "tiktok_caption": "Rules in a house with a cat 🐱 #catsoftiktok #funnycats"
+ },
+ {
+  "id": "b14-poll-dress-up",
+  "format": "poll",
+  "question": "Does your pet wear a Christmas outfit?",
+  "options": [
+   "Yes, full outfit",
+   "Just a bandana or hat",
+   "Absolutely not, they'd never forgive me"
+  ],
+  "footer": "Comment 1, 2 or 3 (photos welcome!)",
+  "caption": "Christmas outfit or no outfit? 🎄🐾\n\nComment 1, 2 or 3. Photos of your festive pets are VERY welcome 👇\n\n#christmaswithpets #dogsofinstagram #catsofinstagram #petsinsweaters",
+  "tiktok_caption": "Does your pet wear a Christmas outfit? 🎄 #petsoftiktok #christmas",
+  "priority": 990
+ },
+ {
+  "id": "b15-quiz-puppies",
+  "format": "quiz",
+  "question": "Newborn puppies are born without which senses?",
+  "options": [
+   "Smell and taste",
+   "Sight and hearing",
+   "Touch"
+  ],
+  "answer": 1,
+  "fact": "Puppies are born with their eyes and ears closed. They open in the first weeks of life.",
+  "caption": "Puppy quiz 🐶 Comment A, B or C before you swipe!\n\n#dogsofinstagram #puppies #dogfacts #petquiz",
+  "tiktok_caption": "Puppy quiz: which senses are puppies born without? 🐶 #dogsoftiktok #quiz"
+ },
+ {
+  "id": "b16-single-fill-cat",
+  "format": "single",
+  "title": "My cat's love language is ______",
+  "lines": [
+   "Examples: knocking things over,",
+   "sitting on my keyboard,",
+   "staring at me at 3 AM"
+  ],
+  "footer": "Fill in the blank below",
+  "caption": "Fill in the blank: my cat's love language is ______ 🐱💛\n\nWe need to know 👇\n\n#catsofinstagram #catmom #funnycats #catlove",
+  "tiktok_caption": "My cat's love language is ___ 🐱 #catsoftiktok"
+ },
+ {
+  "id": "b17-list-dog-park",
+  "format": "list",
+  "kicker": "overheard",
+  "title": "Things you hear\nat the dog park",
+  "items": [
+   [
+    "\"He's friendly!\"",
+    "Running at full speed."
+   ],
+   [
+    "\"What's his name?\"",
+    "Nobody knows the owner's name."
+   ],
+   [
+    "\"Drop it. DROP IT.\"",
+    "It was not dropped."
+   ],
+   [
+    "\"One more minute.\"",
+    "Forty minutes later."
+   ],
+   [
+    "\"He never does this at home.\"",
+    "He does."
+   ]
+  ],
+  "end_title": "Which one have you said?",
+  "end_sub": "Be honest. Comment the number",
+  "caption": "Things you hear at every dog park 🐶😂\n\nWhich one have YOU said? 👇\n\n#dogsofinstagram #dogpark #dogmom #funnydogs",
+  "tiktok_caption": "Things you hear at the dog park 🐶😂 #dogsoftiktok"
+ },
+ {
+  "id": "b18-gift-pick-cat",
+  "format": "gift_pick",
+  "title": "Pick a box for your cat",
+  "reveals": [
+   "A box. Just the empty box.",
+   "A sunny window spot all day",
+   "Breakfast at 5 AM, forever"
+  ],
+  "caption": "Your cat picks a box: 1, 2 or 3? 🎁🐱\n\nComment first, then swipe to see their gift 👇\n\n#catsofinstagram #catmom #catlife #giftforcats",
+  "tiktok_caption": "Pick a gift box for your cat 🎁🐱 #catsoftiktok",
+  "priority": 980
+ },
+ {
+  "id": "b19-quiz-dog-smell",
+  "format": "quiz",
+  "question": "How much stronger is a dog's sense of smell than ours?",
+  "options": [
+   "About 10 times",
+   "About 100 times",
+   "10,000 to 100,000 times"
+  ],
+  "answer": 2,
+  "fact": "Scientists estimate a dog's nose is 10,000 to 100,000 times more sensitive than ours. They know about the snack in your pocket.",
+  "caption": "Dog quiz 🐶👃 Comment A, B or C before you swipe!\n\n#dogsofinstagram #dogfacts #dogmom #petquiz",
+  "tiktok_caption": "How strong is a dog's nose? 🐶👃 #dogsoftiktok #dogfacts #quiz",
+  "priority": 976
+ },
+ {
+  "id": "b20-poll-wake-up",
+  "format": "poll",
+  "question": "Who wakes up first in your house?",
+  "options": [
+   "Me, with an alarm",
+   "The pet, and then me",
+   "The pet, at 5 AM, sitting on my face"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Who's the real alarm clock in your house? ⏰🐾\n\nComment 1, 2 or 3 👇\n\n#dogsofinstagram #catsofinstagram #petparent #morningroutine",
+  "tiktok_caption": "Who wakes up first in your house? ⏰🐾 #petsoftiktok"
+ },
+ {
+  "id": "b21-single-rate-sass",
+  "format": "single",
+  "title": "Rate your pet's sass level",
+  "lines": [
+   "1  Sweet angel, no notes",
+   "5  Side-eye when the treat is late",
+   "10  Knocks things off while looking at you"
+  ],
+  "footer": "Comment 1 to 10",
+  "caption": "On a scale of 1 to 10, how sassy is your pet? 😼\n\nComment the number and the proof 👇\n\n#catsofinstagram #dogsofinstagram #funnypets #sassy",
+  "tiktok_caption": "Rate your pet's sass level 1-10 😼 #petsoftiktok"
+ },
+ {
+  "id": "b22-list-dog-mom-starter",
+  "format": "list",
+  "kicker": "starter pack",
+  "title": "The dog mom\nstarter pack",
+  "items": [
+   [
+    "Dog hair on every outfit.",
+    "It's an accessory now."
+   ],
+   [
+    "Treats in every pocket.",
+    "Including the washing machine."
+   ],
+   [
+    "A camera roll full of the dog.",
+    "Zero photos of you."
+   ],
+   [
+    "The 'walk' word is banned.",
+    "We spell it now. W-A-L-K."
+   ],
+   [
+    "A dog-shaped spot on the couch.",
+    "Permanent."
+   ]
+  ],
+  "end_title": "What's missing from the pack?",
+  "end_sub": "Add yours in the comments",
+  "caption": "The official dog mom starter pack 🐶🎒\n\nWhat would you add? 👇\n\n#dogmom #dogmomlife #dogsofinstagram #doglover",
+  "tiktok_caption": "The dog mom starter pack 🐶 #dogsoftiktok #dogmom"
+ },
+ {
+  "id": "b23-quiz-cat-toes",
+  "format": "quiz",
+  "question": "How many toes does a typical cat have?",
+  "options": [
+   "16",
+   "18",
+   "20"
+  ],
+  "answer": 1,
+  "fact": "Most cats have 18 toes: 5 on each front paw and 4 on each back paw. Cats with extra toes are called polydactyl.",
+  "caption": "Count the beans 🐾 Comment A, B or C before you swipe!\n\n#catsofinstagram #toebeans #catfacts #petquiz",
+  "tiktok_caption": "How many toes does a cat have? 🐾 #catsoftiktok #toebeans #quiz"
+ },
+ {
+  "id": "b24-superhero-name",
+  "format": "name_game",
+  "title": "Find your pet's superhero name",
+  "letters": [
+   "Captain",
+   "Mighty",
+   "Super",
+   "Thunder",
+   "Atomic",
+   "Flash",
+   "Iron",
+   "Shadow",
+   "Turbo",
+   "Cosmic",
+   "Rocket",
+   "Mega",
+   "Ultra",
+   "Hyper",
+   "Golden",
+   "Silver",
+   "Sonic",
+   "Laser",
+   "Storm",
+   "Blaze",
+   "Night",
+   "Wonder",
+   "Electric",
+   "Brave",
+   "Fearless",
+   "Stealth"
+  ],
+  "months": [
+   "Paws",
+   "Whiskers",
+   "Fang",
+   "Tail",
+   "Zoomer",
+   "Barker",
+   "Snoot",
+   "Floof",
+   "Beans",
+   "Howler",
+   "Pounce",
+   "Waggle"
+  ],
+  "footer": "Comment your pet's hero name!",
+  "caption": "Every pet is a hero. Now they get the name 🦸🐾\n\nFirst letter of their name + birth (or adoption) month.\n\nComment your pet's superhero name 👇\n\n#dogsofinstagram #catsofinstagram #petgames #superpet",
+  "tiktok_caption": "Find your pet's superhero name 🦸🐾 #petsoftiktok #game",
+  "priority": 986
+ },
+ {
+  "id": "b25-single-this-or-that-cat",
+  "format": "single",
+  "title": "This or that: cat edition",
+  "lines": [
+   "Box  or  bed",
+   "Window  or  lap",
+   "Laser dot  or  feather toy",
+   "Zoomies  or  20-hour nap"
+  ],
+  "footer": "Comment your cat's picks",
+  "caption": "This or that, cat edition 🐱\n\nPick for your cat. We all know the answer to line 1 👇\n\n#catsofinstagram #catmom #thisorthat #catlife",
+  "tiktok_caption": "This or that: cat edition 🐱 #catsoftiktok #thisorthat"
+ },
+ {
+  "id": "b26-poll-name-origin",
+  "format": "poll",
+  "question": "How did your pet get their name?",
+  "options": [
+   "Food (Biscuit, Mochi, Pepper…)",
+   "A famous character",
+   "A human name (Steve, Linda…)",
+   "It just happened"
+  ],
+  "footer": "Comment 1 to 4 and the name",
+  "caption": "Every pet name has a story 🐾\n\nComment 1-4 AND their name. We want the stories 👇\n\n#dogsofinstagram #catsofinstagram #petnames #petparent",
+  "tiktok_caption": "How did your pet get their name? 🐾 #petsoftiktok #petnames"
+ },
+ {
+  "id": "b27-quiz-greyhound",
+  "format": "quiz",
+  "question": "How fast can a greyhound run at top speed?",
+  "options": [
+   "About 25 mph",
+   "About 45 mph",
+   "About 70 mph"
+  ],
+  "answer": 1,
+  "fact": "Greyhounds can reach about 45 mph (72 km/h), which makes them the fastest dog breed. Then they nap all day.",
+  "caption": "Speed quiz 🐕💨 Comment A, B or C before you swipe!\n\n#dogsofinstagram #greyhound #dogfacts #petquiz",
+  "tiktok_caption": "How fast is a greyhound? 🐕💨 #dogsoftiktok #dogfacts #quiz"
+ },
+ {
+  "id": "b28-list-cat-3am",
+  "format": "list",
+  "kicker": "3 AM report",
+  "title": "What my cat does\nat 3 AM",
+  "items": [
+   [
+    "Sprints down the hallway.",
+    "Nobody is chasing her."
+   ],
+   [
+    "Sits on my chest.",
+    "Just staring. Silently."
+   ],
+   [
+    "Sings the song of her people.",
+    "Very loudly."
+   ],
+   [
+    "Knocks one thing off the shelf.",
+    "To check gravity still works."
+   ],
+   [
+    "Falls asleep at 6 AM.",
+    "Right when my alarm goes off."
+   ]
+  ],
+  "end_title": "What's your cat's 3 AM thing?",
+  "end_sub": "Tell us in the comments",
+  "caption": "The 3 AM report from every cat household 😼🌙\n\nWhat does your cat do at 3 AM? 👇\n\n#catsofinstagram #catmom #funnycats #3amzoomies",
+  "tiktok_caption": "What my cat does at 3 AM 😼🌙 #catsoftiktok #funnycats"
+ },
+ {
+  "id": "b29-single-unpopular",
+  "format": "single",
+  "title": "Unpopular pet opinion?",
+  "lines": [
+   "Tell us the pet take",
+   "that gets you in trouble",
+   "at family dinners."
+  ],
+  "footer": "Comments are open. Be nice!",
+  "caption": "Unpopular pet opinions: go 🍿\n\nKeep it kind, but we want the spicy takes 👇\n\n#dogsofinstagram #catsofinstagram #petparent #hottake",
+  "tiktok_caption": "Unpopular pet opinion? go 🍿 #petsoftiktok"
+ },
+ {
+  "id": "b30-quiz-dalmatian",
+  "format": "quiz",
+  "question": "What do Dalmatian puppies look like when they're born?",
+  "options": [
+   "Fully spotted",
+   "All white",
+   "All black"
+  ],
+  "answer": 1,
+  "fact": "Dalmatian puppies are born white. Their spots start to appear after about 2 weeks.",
+  "caption": "This one surprises everyone 🐶 Comment A, B or C before you swipe!\n\n#dogsofinstagram #dalmatian #dogfacts #petquiz",
+  "tiktok_caption": "Dalmatian puppies are born...? 🐶 #dogsoftiktok #dogfacts #quiz"
+ },
+ {
+  "id": "b31-gift-pick-dog",
+  "format": "gift_pick",
+  "title": "Pick a box for your dog",
+  "reveals": [
+   "A squirrel that finally lets him win",
+   "Endless walkies, no rain, ever",
+   "Cheese. So much cheese."
+  ],
+  "caption": "Your dog picks a box: 1, 2 or 3? 🎁🐶\n\nComment first, then swipe to see the gift 👇\n\n#dogsofinstagram #dogmom #doglife #giftfordogs",
+  "tiktok_caption": "Pick a gift box for your dog 🎁🐶 #dogsoftiktok"
+ },
+ {
+  "id": "b32-poll-treat-hiding",
+  "format": "poll",
+  "question": "Where are the treats hidden in your house?",
+  "options": [
+   "A high cabinet",
+   "A locked container",
+   "Doesn't matter, they always find them"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "The treat security system in your house is… 🦴🔒\n\nComment 1, 2 or 3 (and the time they cracked it) 👇\n\n#dogsofinstagram #catsofinstagram #petlife #funnypets",
+  "tiktok_caption": "Where do you hide the treats? 🦴 #petsoftiktok"
+ },
+ {
+  "id": "b33-list-new-pet-parent",
+  "format": "list",
+  "kicker": "new pet parents",
+  "title": "Things nobody tells\nnew pet parents",
+  "items": [
+   [
+    "You'll never pee alone again.",
+    "They're always invited."
+   ],
+   [
+    "Your heart will grow 3 sizes.",
+    "Grinch-style."
+   ],
+   [
+    "You'll learn 12 new nicknames for them.",
+    "None are their real name."
+   ],
+   [
+    "Your schedule is theirs now.",
+    "Plan accordingly."
+   ],
+   [
+    "It's the best decision you'll ever make.",
+    "No notes."
+   ]
+  ],
+  "end_title": "What would you add?",
+  "end_sub": "Help the new pet parents in the comments",
+  "caption": "Things nobody tells you before you get a pet 🐾💛\n\nWhat would you tell a new pet parent? 👇\n\n#newpuppy #newkitten #petparent #dogsofinstagram",
+  "tiktok_caption": "Things nobody tells new pet parents 🐾 #petsoftiktok #newpuppy"
+ },
+ {
+  "id": "b34-odd-one-out-2",
+  "format": "odd_one_out",
+  "title": "Spot the heart: level 2",
+  "caption": "Level 2 👀 One heart is hiding in the paws.\n\nComment the row and column, then swipe!\n\n#petgames #dogsofinstagram #catsofinstagram #findit",
+  "tiktok_caption": "Spot the heart, level 2 👀 #game #petsoftiktok"
+ },
+ {
+  "id": "b35-single-nicknames",
+  "format": "single",
+  "title": "How many nicknames does your pet have?",
+  "lines": [
+   "Real name: Max",
+   "Also: Maxie, Bubba, Sir Fluff,",
+   "Mr. Wiggles, Potato…"
+  ],
+  "footer": "List yours below",
+  "caption": "Their real name is on the vet records. Everything else is a nickname 😂\n\nList ALL your pet's nicknames 👇\n\n#dogsofinstagram #catsofinstagram #petnames #petparent",
+  "tiktok_caption": "How many nicknames does your pet have? 😂 #petsoftiktok"
+ },
+ {
+  "id": "b36-quiz-basenji",
+  "format": "quiz",
+  "question": "Which dog breed is known as the 'barkless dog'?",
+  "options": [
+   "Basenji",
+   "Beagle",
+   "Husky"
+  ],
+  "answer": 0,
+  "fact": "Basenjis rarely bark. Instead they make a yodel-like sound called a 'baroo'.",
+  "caption": "Dog breed quiz 🐶 Comment A, B or C before you swipe!\n\n#dogsofinstagram #dogbreeds #dogfacts #petquiz",
+  "tiktok_caption": "Which dog breed doesn't bark? 🐶 #dogsoftiktok #quiz"
+ },
+ {
+  "id": "b37-poll-christmas-gift",
+  "format": "poll",
+  "question": "Does your pet get a Christmas present?",
+  "options": [
+   "Yes, wrapped and everything",
+   "Yes, but they open it early",
+   "They get the wrapping paper"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Santa visits the pets too, right? 🎁🐾\n\nComment 1, 2 or 3 👇\n\n#christmaswithpets #dogsofinstagram #catsofinstagram #petgifts",
+  "tiktok_caption": "Does your pet get a Christmas present? 🎁 #petsoftiktok #christmas",
+  "priority": 982
+ },
+ {
+  "id": "b38-list-winter-walks",
+  "format": "list",
+  "kicker": "winter mode",
+  "title": "Winter walks with\na dog be like",
+  "items": [
+   [
+    "5 minutes of putting on layers.",
+    "For a 4-minute walk."
+   ],
+   [
+    "Dog: thrilled. You: frozen.",
+    "Equal partnership."
+   ],
+   [
+    "Sniffing every snow pile.",
+    "Like it's the first snow ever."
+   ],
+   [
+    "Refusing to go home.",
+    "Right when your fingers go numb."
+   ],
+   [
+    "Towel time at the door.",
+    "Muddy paw prints anyway."
+   ]
+  ],
+  "end_title": "Snow lover or couch potato?",
+  "end_sub": "Tell us how your dog does winter",
+  "caption": "Winter walks with a dog: a story in 5 parts ❄️🐶\n\nIs yours a snow lover or a couch potato? 👇\n\n#dogsofinstagram #winterwalk #dogmom #snowdog",
+  "tiktok_caption": "Winter walks with a dog be like ❄️🐶 #dogsoftiktok",
+  "priority": 974
+ },
+ {
+  "id": "b39-single-photo-call",
+  "format": "single",
+  "title": "Show us your pet's best sleeping pose",
+  "lines": [
+   "Upside down?",
+   "Curled like a cinnamon roll?",
+   "Half off the couch?"
+  ],
+  "footer": "Drop the photo in the comments",
+  "caption": "Photo call 📸😴 Show us your pet's best (weirdest) sleeping pose!\n\nDrop it in the comments 👇\n\n#dogsofinstagram #catsofinstagram #sleepingpets #petphotos",
+  "tiktok_caption": "Show us your pet's weirdest sleeping pose 😴 #petsoftiktok"
+ },
+ {
+  "id": "b40-quiz-cat-sweet",
+  "format": "quiz",
+  "question": "Which taste can cats NOT detect?",
+  "options": [
+   "Salty",
+   "Sweet",
+   "Bitter"
+  ],
+  "answer": 1,
+  "fact": "Cats lack a working sweet taste receptor, so they can't taste sweetness. They're all about the meat.",
+  "caption": "Cat quiz 🐱 Comment A, B or C before you swipe!\n\n#catsofinstagram #catfacts #catmom #petquiz",
+  "tiktok_caption": "Which taste can cats NOT detect? 🐱 #catsoftiktok #catfacts #quiz"
+ }
+]

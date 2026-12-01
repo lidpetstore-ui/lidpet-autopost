@@ -1,10 +1,13 @@
 name: Lidpet Auto Post
-# Lidpet v2 (Dec 2026): POST WA7ED F NHAR, community first (80/20). Chouf README.md.
+# Lidpet v2 (Dec 2026): 2 POSTS F NHAR, community first (lists, polls, quizzes, games). Chouf README.md.
 
 on:
   schedule:
-    # GitHub kayt3t3el ~40-60 min: 16:45 UTC -> kaytposta ~17:30 UTC = 12:30 PM New York (hiver).
+    # GitHub kayt3t3el ~40-60 min.
+    # Post 1: 16:45 UTC -> ~17:30 UTC = 12:30 PM New York (hiver)
     - cron: "45 16 * * *"
+    # Post 2: 23:45 UTC -> ~00:30 UTC = 7:30 PM New York (prime time)
+    - cron: "45 23 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -39,11 +42,14 @@ jobs:
       - name: Make creatives (ghir les posts jdad)
         run: python scripts/make_creatives.py
 
+      - name: Community posts men content/bank.json (dima 3 jahzin f queue)
+        run: python scripts/community_render.py --ensure 3
+
       - name: Push creatives (Instagram/Facebook/Pinterest kayjbdo les tsawer men GitHub)
         run: |
           git config user.name "lidpet-autopost"
           git config user.email "lidpet-autopost@users.noreply.github.com"
-          git add ready
+          git add ready community
           git diff --cached --quiet || (git commit -m "creatives: new posts" && git push)
           sleep 20
 
@@ -70,8 +76,9 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           # "0" f Settings > Variables ila bghiti tposti l'Reels b yddik men Telegram
           AUTO_REELS: ${{ vars.AUTO_REELS || '1' }}
-          # v2: 9bel had nhar ma kaytposta walo (Metricool khddam 7ta 11 Dec). Bddelha f Settings > Variables.
-          START_DATE: ${{ vars.START_DATE || '2026-12-12' }}
+          # v2: 9bel had nhar ma kaytposta walo. .skip_slots.json = slots fin kayn post f Metricool.
+          START_DATE: ${{ vars.START_DATE || '2026-12-01' }}
+          MAX_PER_DAY: ${{ vars.MAX_PER_DAY || '2' }}
           PRODUCT_EVERY: ${{ vars.PRODUCT_EVERY || '5' }}
           RECYCLE: "0"
         run: python scripts/post.py
