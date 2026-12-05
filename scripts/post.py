@@ -113,7 +113,13 @@ def instagram_carousel(images, caption):
         ig_wait(k)
     c = graph("POST", f"{IG_USER_ID}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption)["id"]
     ig_wait(c)
-    return graph("POST", f"{IG_USER_ID}/media_publish", creation_id=c)
+    for attempt in range(5):
+        try:
+            return graph("POST", f"{IG_USER_ID}/media_publish", creation_id=c)
+        except RuntimeError as e:
+            if "9007" not in str(e) or attempt == 4:   # 9007 = media not ready yet: tsenna w 3awed
+                raise
+            time.sleep(20)
 
 
 def instagram_reel(video, caption):
@@ -401,7 +407,13 @@ def ny_now():
 def main():
     now = ny_now()
     today = time.strftime("%Y-%m-%d", now)
-    slot = "pm" if now.tm_hour >= 15 else "am"
+    # GitHub kayt3ettel f cron (7ta sa3at), donc l workflow kaydour kol sa3a w hna kankhtaro l "slot":
+    # am = 11:00-15:59 New York, pm = 18:00-23:59 New York. Barra had l wa9t ma kaytposta walo.
+    slot = "am" if 11 <= now.tm_hour < 16 else ("pm" if now.tm_hour >= 18 else None)
+    if slot is None and not DRY:
+        print(f"Barra l wa9t dyal posts (New York {now.tm_hour}h). Walo.")
+        return
+    slot = slot or "am"
     if START_DATE and today < START_DATE and not DRY:
         print(f"Mazal: l automation katbda {START_DATE}.")
         return
@@ -410,8 +422,9 @@ def main():
         print(f"Slot {today}:{slot} f .skip_slots.json (kayn post f Metricool). Walo.")
         return
     history = load_history()
-    if len([h for h in history if h.get("date") == today]) >= MAX_PER_DAY and not DRY:
-        print(f"Deja tposṭaw {MAX_PER_DAY} posts lyoum.")
+    today_posts = [h for h in history if h.get("date") == today]
+    if not DRY and (len(today_posts) >= MAX_PER_DAY or any(h.get("slot") == slot for h in today_posts)):
+        print(f"Slot {today}:{slot} deja tposta (ola {MAX_PER_DAY} posts lyoum).")
         return
 
     folder, kind = None, None
@@ -463,7 +476,7 @@ def main():
         dest = (COMMUNITY_DONE if kind == "community" else DONE)
         dest.mkdir(exist_ok=True)
         shutil.move(str(folder), str(dest / folder.name))
-        history.append({"date": today, "id": folder.name, "type": kind})
+        history.append({"date": today, "slot": slot, "id": folder.name, "type": kind})
         save_history(history)
         if kind == "product":
             LAST_KIND.write_text(cfg.get("kind", "apparel"), encoding="utf-8")
