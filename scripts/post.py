@@ -38,7 +38,7 @@ RECYCLE = env("RECYCLE", "0") == "1"   # v2: ma kan3awdoch nfs l posts
 START_DATE = env("START_DATE", "")       # YYYY-MM-DD: 9bel had nhar ma kaytposta walo (Metricool khddam)
 COMMUNITY, COMMUNITY_DONE = ROOT / "community", ROOT / "community_done"
 HISTORY = ROOT / ".history.json"
-PRODUCT_EVERY = int(env("PRODUCT_EVERY", "5"))   # 1 post dyal produit l kol 5 posts (80/20)
+PRODUCT_EVERY = int(env("PRODUCT_EVERY", "0"))   # 0 = community only; 5 = 1 produit l kol 5 posts
 MAX_PER_DAY = int(env("MAX_PER_DAY", "2"))       # 2 posts f nhar (12:30 PM w 7:30 PM New York)
 SKIP_SLOTS = ROOT / ".skip_slots.json"           # ["2026-12-02:pm", ...] slots fin kayn post f Metricool
 
@@ -108,6 +108,10 @@ def ig_wait(cid, tries=90, delay=5):
 
 
 def instagram_carousel(images, caption):
+    if len(images) == 1:   # carousel khasso 2+ tsawer: post b tswira wa7da = image post 3adi
+        c = graph("POST", f"{IG_USER_ID}/media", image_url=raw_url(images[0]), caption=caption)["id"]
+        ig_wait(c)
+        return graph("POST", f"{IG_USER_ID}/media_publish", creation_id=c)
     kids = [graph("POST", f"{IG_USER_ID}/media", image_url=raw_url(i), is_carousel_item="true")["id"] for i in images[:10]]
     for k in kids:
         ig_wait(k)
@@ -315,6 +319,8 @@ def save_history(h):
 
 def product_allowed(history):
     """80/20: produit ghir ila l (PRODUCT_EVERY-1) posts li 9bel kamlin community."""
+    if PRODUCT_EVERY <= 0:   # 0 = bla posts dyal produit (Dec 2026: community only)
+        return False
     need = PRODUCT_EVERY - 1
     last = [h["type"] for h in history[-need:]]
     return len(last) >= need and all(t == "community" for t in last)

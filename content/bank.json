@@ -756,5 +756,358 @@
   "fact": "Cats lack a working sweet taste receptor, so they can't taste sweetness. They're all about the meat.",
   "caption": "Cat quiz 🐱 Comment A, B or C before you swipe!\n\n#catsofinstagram #catfacts #catmom #petquiz",
   "tiktok_caption": "Which taste can cats NOT detect? 🐱 #catsoftiktok #catfacts #quiz"
+ },
+ {
+  "id": "b41-quiz-dog-teeth",
+  "format": "quiz",
+  "question": "How many teeth does an adult dog have?",
+  "options": [
+   "28",
+   "42",
+   "56"
+  ],
+  "answer": 1,
+  "fact": "Adult dogs have 42 teeth. Puppies start with 28 baby teeth and lose them by about 6 months.",
+  "caption": "Pet quiz 🦷🐶 No googling!\n\nComment A, B or C, then swipe for the answer 👇\n\n#dogsofinstagram #dogfacts #petquiz #dogmom",
+  "tiktok_caption": "How many teeth does a dog have? 🦷🐶 Comment A, B or C #dogsoftiktok #dogfacts #quiz"
+ },
+ {
+  "id": "b42-poll-winter-spot",
+  "format": "poll",
+  "question": "Your pet's favorite spot on a cold day?",
+  "options": [
+   "Right next to the heater",
+   "On my lap, obviously",
+   "Under the blanket with me"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Cold outside, cozy inside ❄️🐾\n\nWhere does your pet hide on a cold day? Comment 1, 2 or 3 👇\n\n#dogsofinstagram #catsofinstagram #cozypets #winterpets",
+  "tiktok_caption": "Where does your pet hide when it's cold? ❄️ #petsoftiktok #cozy"
+ },
+ {
+  "id": "b43-list-dog-dangers",
+  "format": "list",
+  "kicker": "dog logic",
+  "title": "Things my dog thinks\nare dangerous",
+  "items": [
+   [
+    "The vacuum cleaner.",
+    "Sworn enemy since day one."
+   ],
+   [
+    "A plastic bag in the wind.",
+    "Clearly a ghost."
+   ],
+   [
+    "His own hiccups.",
+    "Who did that?!"
+   ],
+   [
+    "The mail carrier.",
+    "Comes back every day. Suspicious."
+   ],
+   [
+    "A new pillow on the couch.",
+    "Bark first, sniff later."
+   ]
+  ],
+  "end_title": "What's your dog scared of?",
+  "end_sub": "The weirder the better, tell us below",
+  "caption": "Brave enough to fight a squirrel. Terrified of a plastic bag 🐶😂\n\nWhat's the silliest thing your dog is scared of? 👇\n\n#dogsofinstagram #funnydogs #doglogic #dogmom",
+  "tiktok_caption": "Things my dog thinks are dangerous 🐶😂 #dogsoftiktok #funnydogs"
+ },
+ {
+  "id": "b44-single-cat-mom-when",
+  "format": "single",
+  "title": "You know you're a cat mom when...",
+  "lines": [
+   "You sit on the edge of your own bed",
+   "Your black clothes are now grey",
+   "You say sorry to the cat for moving"
+  ],
+  "footer": "Finish the sentence in the comments",
+  "caption": "You know you're a cat mom when... 🐱\n\nFinish the sentence. We want the real ones 👇\n\n#catmom #catsofinstagram #catlife #catmomlife",
+  "tiktok_caption": "You know you're a cat mom when... 🐱 #catsoftiktok #catmom"
+ },
+ {
+  "id": "b45-quiz-chow-tongue",
+  "format": "quiz",
+  "question": "Which dog breed is famous for its blue-black tongue?",
+  "options": [
+   "Beagle",
+   "Chow Chow",
+   "Poodle"
+  ],
+  "answer": 1,
+  "fact": "Chow Chows (and Shar-Peis) have blue-black tongues. Chow puppies are born with pink tongues that darken as they grow.",
+  "caption": "Dog breed quiz 👅🐶\n\nComment A, B or C before you swipe 👇\n\n#dogsofinstagram #dogfacts #petquiz #dogbreeds",
+  "tiktok_caption": "Which dog has a blue tongue? 👅 Comment A, B or C #dogsoftiktok #dogfacts"
+ },
+ {
+  "id": "b46-gift-pick-2027",
+  "format": "gift_pick",
+  "title": "Pick a box: your pet's 2027",
+  "reveals": [
+   "A year of sunny naps",
+   "More treats, zero baths",
+   "A new best friend next door"
+  ],
+  "not_before": "2027-01-01",
+  "caption": "New year, new box 🎁🐾\n\nPick 1, 2 or 3 for your pet's 2027, then swipe 👇\n\n#newyear #dogsofinstagram #catsofinstagram #petgames",
+  "tiktok_caption": "Pick a box for your pet's 2027 🎁🐾 #petsoftiktok #newyear"
+ },
+ {
+  "id": "b47-poll-boss",
+  "format": "poll",
+  "question": "Who is the real boss in your house?",
+  "options": [
+   "Me, of course",
+   "The pet, obviously",
+   "We don't talk about it"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Be honest 👀🐾\n\nWho's really in charge at your place? Comment 1, 2 or 3 👇\n\n#petparent #dogsofinstagram #catsofinstagram #funnypets",
+  "tiktok_caption": "Who's the real boss in your house? 👀🐾 #petsoftiktok"
+ },
+ {
+  "id": "b48-name-winter",
+  "format": "name_game",
+  "title": "Find your pet's winter name",
+  "letters": [
+   "Snowy",
+   "Frosty",
+   "Cozy",
+   "Fluffy",
+   "Icy",
+   "Jingle",
+   "Sparkle",
+   "Twinkle",
+   "Cocoa",
+   "Mitten",
+   "Blizzard",
+   "Velvet",
+   "Starry",
+   "Toasty",
+   "Sleepy",
+   "Crystal",
+   "Polar",
+   "Snuggly",
+   "Glitter",
+   "Marshmallow",
+   "Pine",
+   "Maple",
+   "Winter",
+   "Cuddle",
+   "Peppermint",
+   "Fuzzy"
+  ],
+  "months": [
+   "Paws",
+   "Snowball",
+   "Whiskers",
+   "Muffin",
+   "Boots",
+   "Beans",
+   "Snoot",
+   "Floof",
+   "Cookie",
+   "Sprinkles",
+   "Nugget",
+   "Pudding"
+  ],
+  "footer": "Comment your pet's winter name!",
+  "caption": "Every pet needs a winter name ❄️🐾\n\nFirst letter of their name + birth (or adoption) month.\n\nComment the result 👇\n\n#dogsofinstagram #catsofinstagram #petgames #winter",
+  "tiktok_caption": "Find your pet's winter name ❄️🐾 #petsoftiktok #game"
+ },
+ {
+  "id": "b49-quiz-dog-colors",
+  "format": "quiz",
+  "question": "What colors can dogs see best?",
+  "options": [
+   "Only black and white",
+   "Blue and yellow",
+   "Red and green"
+  ],
+  "answer": 1,
+  "fact": "Dogs aren't color-blind in black and white. They see mostly blues and yellows, while red and green look greyish-brown to them.",
+  "caption": "Myth or fact? 👀🐶\n\nComment A, B or C, then swipe for the answer 👇\n\n#dogsofinstagram #dogfacts #petquiz #doglover",
+  "tiktok_caption": "What colors can dogs see? 👀 Comment A, B or C #dogsoftiktok #dogfacts"
+ },
+ {
+  "id": "b50-list-cat-judges",
+  "format": "list",
+  "kicker": "cat logic",
+  "title": "Things my cat\njudges me for",
+  "items": [
+   [
+    "Eating without sharing.",
+    "The stare says it all."
+   ],
+   [
+    "Closing any door.",
+    "Ever."
+   ],
+   [
+    "Being 3 minutes late with dinner.",
+    "Unacceptable."
+   ],
+   [
+    "Singing in the shower.",
+    "She left the room."
+   ],
+   [
+    "Petting another animal.",
+    "Betrayal."
+   ]
+  ],
+  "end_title": "What does your cat judge you for?",
+  "end_sub": "Confess in the comments",
+  "caption": "Living with a cat = living with a tiny judge 😼\n\nWhat does yours judge you for? 👇\n\n#catsofinstagram #catmom #funnycats #catlogic",
+  "tiktok_caption": "Things my cat judges me for 😼 #catsoftiktok #funnycats"
+ },
+ {
+  "id": "b51-single-theme-song",
+  "format": "single",
+  "title": "If your pet had a theme song...",
+  "lines": [
+   "What would it be?",
+   "Bonus points for the zoomies soundtrack"
+  ],
+  "footer": "Drop the song in the comments",
+  "caption": "Every pet has a theme song 🎶🐾\n\nWhat's your pet's? Drop the song below 👇\n\n#dogsofinstagram #catsofinstagram #petlife #funnypets",
+  "tiktok_caption": "What's your pet's theme song? 🎶🐾 #petsoftiktok"
+ },
+ {
+  "id": "b52-quiz-smallest-dog",
+  "format": "quiz",
+  "question": "Which is the smallest dog breed in the world?",
+  "options": [
+   "Pomeranian",
+   "Chihuahua",
+   "Yorkshire Terrier"
+  ],
+  "answer": 1,
+  "fact": "The Chihuahua is the smallest dog breed. Many weigh under 6 pounds (about 2.7 kg).",
+  "caption": "Small dog, big attitude 🐶\n\nComment A, B or C before you swipe 👇\n\n#dogsofinstagram #dogfacts #petquiz #smalldogs",
+  "tiktok_caption": "Smallest dog breed? 🐶 Comment A, B or C #dogsoftiktok #dogfacts"
+ },
+ {
+  "id": "b53-poll-tv",
+  "format": "poll",
+  "question": "Does your pet watch TV?",
+  "options": [
+   "Yes, nature shows only",
+   "Only to bark at the dogs on screen",
+   "Nope, they watch me instead"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Couch potato check 📺🐾\n\nDoes your pet watch TV? Comment 1, 2 or 3 👇\n\n#dogsofinstagram #catsofinstagram #funnypets #petlife",
+  "tiktok_caption": "Does your pet watch TV? 📺🐾 #petsoftiktok"
+ },
+ {
+  "id": "b54-list-cold-days-cat",
+  "format": "list",
+  "kicker": "cat logic",
+  "title": "Cold days with\na cat be like",
+  "items": [
+   [
+    "Steals your seat the second you stand.",
+    "It was warm. Now it's hers."
+   ],
+   [
+    "Follows the sun patch across the floor.",
+    "All. Day."
+   ],
+   [
+    "Sleeps on the laptop.",
+    "Work can wait."
+   ],
+   [
+    "Wants under the blanket.",
+    "Then out. Then in."
+   ],
+   [
+    "Sits on the heater vent.",
+    "Personal sauna."
+   ]
+  ],
+  "end_title": "Which one is your cat?",
+  "end_sub": "Comment the number",
+  "caption": "Cats on cold days are a whole mood ❄️😼\n\nWhich one is yours? Comment the number 👇\n\n#catsofinstagram #catmom #cozycats #winter",
+  "tiktok_caption": "Cold days with a cat be like ❄️😼 #catsoftiktok"
+ },
+ {
+  "id": "b55-quiz-cat-knead",
+  "format": "quiz",
+  "question": "Why do cats knead blankets?",
+  "options": [
+   "They are making bread",
+   "It's a comfort habit from kittenhood",
+   "They are angry"
+  ],
+  "answer": 1,
+  "fact": "Kittens knead while nursing. Many cats keep the habit and knead when they feel safe and happy.",
+  "caption": "Making biscuits 🍞🐱\n\nWhy do cats do it? Comment A, B or C, then swipe 👇\n\n#catsofinstagram #catfacts #petquiz #catmom",
+  "tiktok_caption": "Why do cats make biscuits? 🍞🐱 #catsoftiktok #catfacts"
+ },
+ {
+  "id": "b56-poll-walk-time",
+  "format": "poll",
+  "question": "Best walk of the day?",
+  "options": [
+   "Early morning, quiet streets",
+   "Lunch break sniff-a-thon",
+   "Late evening, the long one"
+  ],
+  "footer": "Comment 1, 2 or 3",
+  "caption": "Dog people, important question 🐶🚶‍♀️\n\nWhich walk is the best one? Comment 1, 2 or 3 👇\n\n#dogsofinstagram #dogwalk #dogmom #doglife",
+  "tiktok_caption": "Best walk of the day? 🐶 #dogsoftiktok #dogwalk"
+ },
+ {
+  "id": "b57-single-pet-job",
+  "format": "single",
+  "title": "If your pet had a job...",
+  "lines": [
+   "Security guard (barks at leaves)",
+   "Food critic (eats everything)",
+   "Professional napper",
+   "Office manager (sits on the keyboard)"
+  ],
+  "footer": "What job would yours have?",
+  "caption": "Every pet has a career path 💼🐾\n\nWhat job would yours have? 👇\n\n#dogsofinstagram #catsofinstagram #funnypets #petlife",
+  "tiktok_caption": "If your pet had a job 💼🐾 #petsoftiktok"
+ },
+ {
+  "id": "b58-odd-one-out-3",
+  "format": "odd_one_out",
+  "title": "Spot the heart: level 3",
+  "caption": "Level 3, the hard one 👀\n\nComment the row and column, then swipe!\n\n#petgames #dogsofinstagram #catsofinstagram #findit",
+  "tiktok_caption": "Spot the heart, level 3 👀 #game #petsoftiktok"
+ },
+ {
+  "id": "b59-quiz-dog-paws",
+  "format": "quiz",
+  "question": "Where do dogs sweat?",
+  "options": [
+   "All over their body",
+   "Through their paw pads",
+   "Dogs don't sweat at all"
+  ],
+  "answer": 1,
+  "fact": "Dogs sweat mainly through their paw pads. To cool down they mostly pant.",
+  "caption": "Quick dog quiz 🐾\n\nComment A, B or C, then swipe for the answer 👇\n\n#dogsofinstagram #dogfacts #petquiz #dogmom",
+  "tiktok_caption": "Where do dogs sweat? 🐾 Comment A, B or C #dogsoftiktok #dogfacts"
+ },
+ {
+  "id": "b60-gift-pick-cat-2",
+  "format": "gift_pick",
+  "title": "Pick a box for your cat, round 2",
+  "reveals": [
+   "A box. Just the box.",
+   "A red dot she finally catches",
+   "Breakfast at 4 AM, every day"
+  ],
+  "caption": "Your cat picks a box: 1, 2 or 3? 🎁🐱\n\nComment first, then swipe 👇\n\n#catsofinstagram #catmom #catlife #petgames",
+  "tiktok_caption": "Pick a gift box for your cat 🎁🐱 #catsoftiktok"
  }
 ]

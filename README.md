@@ -3,7 +3,8 @@
 **Strategy:** njam3o community dyal dog & cat lovers, machi nbi3o f kol post.
 - **2 posts f nhar**: 12:30 PM w 7:30 PM New York (`MAX_PER_DAY=2`).
 - **Formats:** lists, polls, this-or-that, humor, **quizzes** (jawab f slide lekher), **games** (pick a box, elf/superhero name, find the heart).
-- **80/20:** 4 posts community 9bel ma ytposta post dyal produit (`PRODUCT_EVERY=5`).
+- **Bla produits (mn 9 Dec 2026):** `PRODUCT_EVERY=0`, ghir community. Ila bghiti 80/20 men jdid, dir variable `PRODUCT_EVERY=5`.
+- **Metricool:** ghir Pinterest (pins l Etsy). Instagram w Facebook ghir men had l automation.
 - **Queue ma katkhwach:** kol run kay9ad posts jdad men `content/bank.json` (`scripts/community_render.py --ensure 3`). Kol post kaytposta merra wa7da (RECYCLE=0). Mlli ybda l bank y9errab ysali, kaywslek message f Telegram.
 - **Telegram:** kol post kaywslek f Telegram (tsawer + caption TikTok) bach tposti f TikTok.
 - **`.skip_slots.json`:** slots fin kayn post f Metricool (masalan `2026-12-02:pm`), GitHub ma kayposti fihom.
