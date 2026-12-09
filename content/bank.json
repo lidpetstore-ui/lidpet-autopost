@@ -1109,5 +1109,69 @@
   ],
   "caption": "Your cat picks a box: 1, 2 or 3? 🎁🐱\n\nComment first, then swipe 👇\n\n#catsofinstagram #catmom #catlife #petgames",
   "tiktok_caption": "Pick a gift box for your cat 🎁🐱 #catsoftiktok"
+ },
+ {
+  "id": "b61-list-cat-mom-types",
+  "format": "list",
+  "kicker": "cat mom quiz",
+  "title": "What kind of\ncat mom are you?",
+  "items": [
+   [
+    "The Crazy Cat Mom.",
+    "More cat photos than human ones. Proudly."
+   ],
+   [
+    "The Cat Mom Club member.",
+    "Plans canceled. Cat is asleep on her."
+   ],
+   [
+    "The Cat Mama.",
+    "Talks to her cat in a special voice. All day."
+   ],
+   [
+    "The Cat Butler.",
+    "Breakfast at 4 AM, served with a smile."
+   ],
+   [
+    "The Cat Lady in Training.",
+    "One cat. For now."
+   ]
+  ],
+  "end_title": "Which one are you?",
+  "end_sub": "Comment the number and tag a cat mom friend",
+  "caption": "Be honest: which cat mom are you? 🐱\n\n1, 2, 3, 4 or 5? Comment your number and tag the cat mom who is definitely a 1 👇\n\n#catmom #catsofinstagram #catlady #catlife",
+  "tiktok_caption": "What kind of cat mom are you? 🐱 Comment your number #catmom #catsoftiktok"
+ },
+ {
+  "id": "b62-list-dog-mom-types",
+  "format": "list",
+  "kicker": "dog mom quiz",
+  "title": "What kind of\ndog mom are you?",
+  "items": [
+   [
+    "The 5 AM Walker.",
+    "Rain or shine. Mostly rain."
+   ],
+   [
+    "The Dog Mama.",
+    "Her dog has more outfits than she does."
+   ],
+   [
+    "The Treat Dealer.",
+    "Pockets full of snacks. Always."
+   ],
+   [
+    "The Bed Sharer.",
+    "Owns a king bed. Sleeps on 10% of it."
+   ],
+   [
+    "The Proud Rescue Mom.",
+    "Will tell you the adoption story. Twice."
+   ]
+  ],
+  "end_title": "Which one are you?",
+  "end_sub": "Comment the number and tag a dog mom friend",
+  "caption": "Dog moms, which one are you? 🐶\n\nComment your number. Bonus points if you're all 5 👇\n\n#dogmom #dogsofinstagram #dogmama #doglife",
+  "tiktok_caption": "What kind of dog mom are you? 🐶 Comment your number #dogmom #dogsoftiktok"
  }
 ]
