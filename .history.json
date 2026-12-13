@@ -24,5 +24,11 @@
   "slot": "pm",
   "id": "b02-poll-bed",
   "type": "community"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "am",
+  "id": "07-dear-santa-dog",
+  "type": "community"
  }
 ]
