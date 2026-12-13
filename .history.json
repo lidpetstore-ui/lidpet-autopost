@@ -18,5 +18,11 @@
   "date": "2026-12-04",
   "id": "02-cat-mom-truths",
   "type": "community"
+ },
+ {
+  "date": "2026-12-12",
+  "slot": "pm",
+  "id": "b02-poll-bed",
+  "type": "community"
  }
 ]
