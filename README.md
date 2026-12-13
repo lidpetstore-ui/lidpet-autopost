@@ -1,7 +1,7 @@
 # Lidpet Auto Post v2 (Dec 2026): community first
 
 **Strategy:** njam3o community dyal dog & cat lovers, machi nbi3o f kol post.
-- **2 posts f nhar**: 12:30 PM w 7:30 PM New York (`MAX_PER_DAY=2`).
+- **2 posts f nhar**: wa7ed f sba7 (08:00-16:00) w wa7ed f l3chiya/lil (17:00-05:00) New York, 3la 7sab imta GitHub kaydour l workflow (`MAX_PER_DAY=2`).
 - **Formats:** lists, polls, this-or-that, humor, **quizzes** (jawab f slide lekher), **games** (pick a box, elf/superhero name, find the heart).
 - **Bla produits (mn 9 Dec 2026):** `PRODUCT_EVERY=0`, ghir community. Ila bghiti 80/20 men jdid, dir variable `PRODUCT_EVERY=5`.
 - **Metricool:** ghir Pinterest (pins l Etsy). Instagram w Facebook ghir men had l automation.

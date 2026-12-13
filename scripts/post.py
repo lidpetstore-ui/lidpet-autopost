@@ -39,7 +39,7 @@ START_DATE = env("START_DATE", "")       # YYYY-MM-DD: 9bel had nhar ma kaytpost
 COMMUNITY, COMMUNITY_DONE = ROOT / "community", ROOT / "community_done"
 HISTORY = ROOT / ".history.json"
 PRODUCT_EVERY = int(env("PRODUCT_EVERY", "0"))   # 0 = community only; 5 = 1 produit l kol 5 posts
-MAX_PER_DAY = int(env("MAX_PER_DAY", "2"))       # 2 posts f nhar (12:30 PM w 7:30 PM New York)
+MAX_PER_DAY = int(env("MAX_PER_DAY", "2"))       # 2 posts f nhar (slots f slot_for)
 SKIP_SLOTS = ROOT / ".skip_slots.json"           # ["2026-12-02:pm", ...] slots fin kayn post f Metricool
 
 GRAPH = "https://graph.facebook.com/v21.0"
@@ -410,12 +410,20 @@ def ny_now():
     return time.gmtime(time.time() - 5 * 3600)
 
 
+def slot_for(ts):
+    """(date, slot) f wa9t New York. am = 08:00-15:59, pm = 17:00-04:59 (mor nss lil kat7seb 3la nhar li fat).
+    Wase3 b l3ani: GitHub kayt3ettel f cron 7ta 9 sway3 (10-13 Dec 2026: l runs wslo 1h, 3h, 7h, 9h New York,
+    w 7ta wa7ed ma tposta b l wa9t l 9dim 11-16 / 18-24)."""
+    ny = time.gmtime(ts - 5 * 3600)
+    if ny.tm_hour < 5:
+        return time.strftime("%Y-%m-%d", time.gmtime(ts - 29 * 3600)), "pm"
+    slot = "am" if 8 <= ny.tm_hour < 16 else ("pm" if ny.tm_hour >= 17 else None)
+    return time.strftime("%Y-%m-%d", ny), slot
+
+
 def main():
     now = ny_now()
-    today = time.strftime("%Y-%m-%d", now)
-    # GitHub kayt3ettel f cron (7ta sa3at), donc l workflow kaydour kol sa3a w hna kankhtaro l "slot":
-    # am = 11:00-15:59 New York, pm = 18:00-23:59 New York. Barra had l wa9t ma kaytposta walo.
-    slot = "am" if 11 <= now.tm_hour < 16 else ("pm" if now.tm_hour >= 18 else None)
+    today, slot = slot_for(time.time())
     if slot is None and not DRY:
         print(f"Barra l wa9t dyal posts (New York {now.tm_hour}h). Walo.")
         return
