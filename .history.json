@@ -36,5 +36,11 @@
   "slot": "pm",
   "id": "b03-gift-pick",
   "type": "community"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "am",
+  "id": "04-chaos-level",
+  "type": "community"
  }
 ]
