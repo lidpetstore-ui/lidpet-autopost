@@ -48,5 +48,11 @@
   "slot": "am",
   "id": "b05-quiz-dog-nose",
   "type": "community"
+ },
+ {
+  "date": "2026-12-15",
+  "slot": "pm",
+  "id": "03-christmas-tree-vs-pets",
+  "type": "community"
  }
 ]
