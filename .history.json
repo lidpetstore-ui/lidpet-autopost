@@ -72,5 +72,11 @@
   "slot": "pm",
   "id": "b11-odd-one-out",
   "type": "community"
+ },
+ {
+  "date": "2026-12-18",
+  "slot": "am",
+  "id": "05-team-dog-or-cat",
+  "type": "community"
  }
 ]
