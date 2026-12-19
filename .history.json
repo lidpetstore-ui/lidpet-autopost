@@ -90,5 +90,11 @@
   "slot": "am",
   "id": "08-cat-knocked-off",
   "type": "community"
+ },
+ {
+  "date": "2026-12-19",
+  "slot": "pm",
+  "id": "b10-quiz-kittens",
+  "type": "community"
  }
 ]
