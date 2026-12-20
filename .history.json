@@ -102,5 +102,11 @@
   "slot": "am",
   "id": "14-this-or-that-christmas",
   "type": "community"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "pm",
+  "id": "b37-poll-christmas-gift",
+  "type": "community"
  }
 ]
