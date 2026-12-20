@@ -96,5 +96,11 @@
   "slot": "pm",
   "id": "b10-quiz-kittens",
   "type": "community"
+ },
+ {
+  "date": "2026-12-20",
+  "slot": "am",
+  "id": "14-this-or-that-christmas",
+  "type": "community"
  }
 ]
