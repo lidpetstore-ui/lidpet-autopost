@@ -108,5 +108,11 @@
   "slot": "pm",
   "id": "b37-poll-christmas-gift",
   "type": "community"
+ },
+ {
+  "date": "2026-12-21",
+  "slot": "pm",
+  "id": "06-fill-the-blank",
+  "type": "community"
  }
 ]
