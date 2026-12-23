@@ -114,5 +114,11 @@
   "slot": "pm",
   "id": "06-fill-the-blank",
   "type": "community"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "pm",
+  "id": "b18-gift-pick-cat",
+  "type": "community"
  }
 ]
