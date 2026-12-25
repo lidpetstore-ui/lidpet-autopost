@@ -126,5 +126,11 @@
   "slot": "pm",
   "id": "09-pet-parent-confessions",
   "type": "community"
+ },
+ {
+  "date": "2026-12-24",
+  "slot": "pm",
+  "id": "b04-list-cat-loves-you",
+  "type": "community"
  }
 ]
