@@ -144,5 +144,11 @@
   "slot": "pm",
   "id": "b19-quiz-dog-smell",
   "type": "community"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "am",
+  "id": "10-dog-vocabulary",
+  "type": "community"
  }
 ]
