@@ -150,5 +150,11 @@
   "slot": "am",
   "id": "10-dog-vocabulary",
   "type": "community"
+ },
+ {
+  "date": "2026-12-27",
+  "slot": "pm",
+  "id": "b38-list-winter-walks",
+  "type": "community"
  }
 ]
