@@ -162,5 +162,11 @@
   "slot": "pm",
   "id": "11-new-year-resolutions",
   "type": "community"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "pm",
+  "id": "b42-poll-winter-spot",
+  "type": "community"
  }
 ]
