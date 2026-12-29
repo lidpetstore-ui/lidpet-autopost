@@ -156,5 +156,11 @@
   "slot": "pm",
   "id": "b38-list-winter-walks",
   "type": "community"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "pm",
+  "id": "11-new-year-resolutions",
+  "type": "community"
  }
 ]
